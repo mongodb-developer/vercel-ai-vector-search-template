@@ -58,6 +58,15 @@ This will vectorize the "FancyWidget" under `./fake_docs` docs as context for th
 Create your MongoDB Deployment and get your connection URI:
 - [Atlas quick start](https://www.mongodb.com/docs/atlas/getting-started/)
 
+  * [Use a free Atlas account](https://www.mongodb.com/cloud/atlas/register) (recommended if you plan to keep your work)
+    * Register for a free MongoDB Atlas account
+    * Create a new database cluster
+    * Obtain the connection string
+  * Try it now (no account required) with an Ephemeral Atlas Cluster
+    * Run one command that creates an [Atlas Ephemeral Cluster](https://www.mongodb.com/docs/atlas/tutorial/create-ephemeral-cluster/#create-the-ephemeral-cluster) to get a free cluster and connection string. It lasts 48 hours. Claim it by registering within 7 days to keep it.
+
+
+
 Create an [atlas vector index](https://www.mongodb.com/docs/atlas/atlas-vector-search/create-index/) named `vector_index` on database `docs` collection ```embeddings```:
 ```
 {
